@@ -9,7 +9,6 @@ Thumbs.db
 *.swo
 *~
 .idea/
-.vscode/
 *.sublime-*
 
 # ===========================
@@ -102,7 +101,6 @@ go.work
 out/
 
 # VS Code
-.vscode/
 *.code-workspace
 
 # Eclipse
@@ -169,3 +167,4 @@ tmp/
 *.tar.gz
 *.rar
 *.7z
+config.bat

@@ -1,4 +1,4 @@
-# Longest Common Prefix
+# Container With Most Water
 
 **Source**: [LeetCode #11](https://leetcode.com/problems/container-with-most-water)
 
